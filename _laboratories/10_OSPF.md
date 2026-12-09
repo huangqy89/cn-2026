@@ -10,6 +10,6 @@ links:
       name: slides
     - url: /static_files/laboratory/ospf/OSPF实验指导手册.docx
       name: manual
-    - url: https://web.ugreen.cloud/web/#/file/1eb68389fd7048208bc0d92ae11cc6ed
-      name: submission site
+    - url: /static_files/laboratory/ospf/grades.txt
+      name: grades
 ---

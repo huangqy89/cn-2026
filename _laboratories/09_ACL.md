@@ -10,8 +10,8 @@ links:
       name: slides
     - url: /static_files/laboratory/acl/控制访问列表实验指导手册.docx
       name: manual
-    - url: https://web.ugreen.cloud/web/#/file/89fa8983efd44c8699c8b26c350bf6fd
-      name: submission site1
-    - url: https://web.ugreen.cloud/web/#/file/8733649656164fbfa444c74c96616597
-      name: submission site2
+    - url: /static_files/laboratory/acl/grades1.txt
+      name: grades1
+    - url: /static_files/laboratory/acl/grades2.txt
+      name: grades2
 ---
