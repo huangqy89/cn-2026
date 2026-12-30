@@ -10,6 +10,6 @@ links:
       name: slides
     - url: /static_files/laboratory/vlan/跨交换机实现VLAN实验指导手册.docx
       name: manual
-    - url: https://web.ugreen.cloud/web/#/file/656e3bd9ff2844aab1405ab26087b9bc
-      name: submission site
+    - url: /static_files/laboratory/vlan/grades.txt
+      name: grades
 ---
